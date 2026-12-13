@@ -1,0 +1,55 @@
+\documentclass[twocolumn]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[exponent-product = \cdot]{siunitx}
+\usepackage{amsmath}
+\usepackage{esdiff}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage[main=ngerman]{babel}
+\usepackage{csquotes}
+\usepackage{tabularx}
+\usepackage{pdfpages}
+\usepackage{hyperref}
+\usepackage{subcaption}
+\usepackage[labelfont=bf]{caption}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{hhline}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage{amssymb}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.95]{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[table]{xcolor}
+
+\sisetup{
+    locale = DE,
+    output-decimal-marker = {,}
+}
+
+\DeclareSIUnit\angstrom{\text {Å}}
+\author{}
+\date{\today}
+
+\begin{document}
+
+\includepdf[pages=-1]{assets/your_cover.pdf}
+
+\onecolumn
+\tableofcontents
+\clearpage
+
+\twocolumn
+\input{sections/Versuchsziel.tex}
+\input{sections/Grundlagen.tex}
+\input{sections/Versuchsaufbau.tex}
+\input{sections/Auswertung.tex}
+\input{sections/Zusammenfassung.tex}
+\input{sections/Literatur.tex}
+
+\onecolumn
+\input{sections/Anhang.tex}
+
+\end{document}
